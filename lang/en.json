@@ -1,0 +1,105 @@
+{
+  "S187AUTO": {
+    "Settings": {
+      "mode": {
+        "Name": "How effects are applied",
+        "Hint": "Automatic applies everything the rules text states plainly and offers the rest as buttons on the chat card. Buttons only never changes a sheet until someone presses a button.",
+        "Auto": "Automatic",
+        "Buttons": "Buttons only"
+      },
+      "players": {
+        "Name": "Automate player actions",
+        "Hint": "Casts, rolls and items used by players apply their effects through the active GM. When off, players' cards show buttons for the GM to press."
+      },
+      "casterChooses": {
+        "Name": "Casters answer their own prompts",
+        "Hint": "When an effect asks a question (Resist Energy: which type?), ask the player who cast it. If they do not answer within a minute, the GM is asked instead."
+      },
+      "spells": {
+        "Name": "Spells without a roll",
+        "Hint": "Apply spells such as Haste, Heroism and Bless to their targets or caster when they are cast."
+      },
+      "rolls": {
+        "Name": "Saves and spell attacks",
+        "Hint": "Apply the result for the degree of success rolled against a spell or item, such as Fear, Slow or a grenade."
+      },
+      "items": {
+        "Name": "Consumables and item cards",
+        "Hint": "Apply potions, elixirs, serums and other consumables when used, and offer buttons on the cards of items with an activation."
+      },
+      "strikes": {
+        "Name": "Weapon Strikes",
+        "Hint": "Apply what a bomb or weapon does on a hit or critical hit, including its property runes, upgrades and loaded ammunition."
+      },
+      "ignored": {
+        "Name": "Leave these alone",
+        "Hint": "Names of spells and items this module should ignore, separated by commas."
+      }
+    },
+    "Card": {
+      "Apply": "Apply",
+      "ApplyTo": "Apply to {name}",
+      "ApplyHint": "Apply this effect.",
+      "ShiftHint": "Uses your targets, then creatures in the placed area, then your selected tokens. Hold Shift to use targets for an effect that would go to the caster.",
+      "Undo": "Undo",
+      "SaveDC": "{save} DC {dc}",
+      "SaveHint": "Roll this save for {name}.",
+      "HiddenCreature": "Creature",
+      "Unidentified": "Unidentified effect"
+    },
+    "Chat": {
+      "GrantedBy": "Granted by {source}.",
+      "DurationRoll": "Duration ({unit})",
+      "Unknown": "Effect"
+    },
+    "Status": {
+      "applied": "Applied",
+      "immune": "Immune: not applied",
+      "kept": "Already has this at the same or a higher value",
+      "stronger": "Already has a stronger version of this",
+      "cancelled": "Not applied: a choice was cancelled",
+      "missing": "The effect could not be found",
+      "invalid": "This kind of actor cannot receive effects",
+      "undone": "Undone"
+    },
+    "Reason": {
+      "basic": "The text does not say which results of the save this applies to.",
+      "benefit": "This benefits the caster, sometimes only under a condition.",
+      "caster": "The text may mean the caster or an ally.",
+      "choice": "The text offers a choice.",
+      "conditional": "Only under a condition described in the text.",
+      "enemy": "The spell is for willing creatures, and this one is an enemy.",
+      "extra": "A side effect that applies only in some cases.",
+      "heightened": "The results change when this is cast at a higher rank. Check the text.",
+      "manual": "Apply when the activation or description calls for it.",
+      "noGM": "No GM was online to apply this.",
+      "noTarget": "Nothing was targeted when this was cast.",
+      "noMark": "Target the creature this works against, then press the button.",
+      "partial": "The text does not settle whether this applies at this result.",
+      "range": "The spell does not say who is affected.",
+      "relative": "Applies only in relation to a particular creature.",
+      "save": "A saving throw may decide this.",
+      "source": "More than one thing on the weapon calls for this save; apply it if this is the one.",
+      "specialization": "Only if the user has the critical specialization effect.",
+      "tooMany": "More creatures were targeted than the spell allows.",
+      "value": "The text does not state a value.",
+      "duration": "The text ends this sooner than the system can track.",
+      "version": "The text gives several versions; apply it if this is the one.",
+      "variant": "There are several versions; pick the one that fits."
+    },
+    "Duration": {
+      "unlimited": "until removed",
+      "one": { "rounds": "1 round", "minutes": "1 minute", "hours": "1 hour", "days": "1 day" },
+      "many": { "rounds": "{amount} rounds", "minutes": "{amount} minutes", "hours": "{amount} hours", "days": "{amount} days" },
+      "origin": { "start": "until the caster's next turn", "end": "until the end of the caster's next turn", "now": "until the end of the caster's turn" },
+      "target": { "start": "until its next turn", "end": "until the end of its next turn", "now": "until the end of its turn" }
+    },
+    "Units": { "rounds": "rounds", "minutes": "minutes", "hours": "hours", "days": "days" },
+    "Warn": {
+      "Failed": "PF2e/SF2e Automations: something went wrong. Check the creature before applying by hand; details are in the console (F12).",
+      "NoGM": "A GM must be online to apply this.",
+      "NotAllowed": "You do not have permission to apply this.",
+      "PickTarget": "Target a creature first."
+    }
+  }
+}

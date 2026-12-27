@@ -1,0 +1,9 @@
+{
+  "name": "scorpious187s-pf2e-sf2e-automations",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "coverage": "node tools/coverage.mjs"
+  }
+}
