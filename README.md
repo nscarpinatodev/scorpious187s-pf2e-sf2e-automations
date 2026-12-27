@@ -103,6 +103,9 @@ Paste this manifest URL into *Install Module*:
 https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-automations/releases/latest/download/module.json
 ```
 
+Requires [Scorpious187's Module Library](https://github.com/nscarpinatodev/scorpious187s-lib), which
+tells GMs when an update is out. Foundry offers to install it along with this module.
+
 ## Licence
 
 MIT for the code. See [NOTICES.md](NOTICES.md) for Paizo and ORC notices.

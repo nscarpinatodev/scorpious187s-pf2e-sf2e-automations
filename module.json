@@ -2,7 +2,7 @@
   "id": "scorpious187s-pf2e-sf2e-automations",
   "title": "Scorpious187's PF2e/SF2e Automations",
   "description": "Applies the effects and conditions of spells and items for you, as their own rules text describes: buffs land on their targets, saves hand out the right result, potions affect whoever drinks them. Anything the text leaves open becomes a button on the chat card. Works in both the Pathfinder Second Edition and Starfinder Second Edition systems.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -15,6 +15,16 @@
     }
   ],
   "relationships": {
+    "requires": [
+      {
+        "id": "scorpious187s-lib",
+        "type": "module",
+        "manifest": "https://github.com/nscarpinatodev/scorpious187s-lib/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "0.3.0"
+        }
+      }
+    ],
     "systems": [
       {
         "id": "pf2e",
@@ -50,7 +60,7 @@
   "socket": false,
   "url": "https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-automations",
   "manifest": "https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-automations/releases/latest/download/module.json",
-  "download": "https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-automations/releases/download/v0.1.0/module.zip",
+  "download": "https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-automations/releases/download/v0.1.1/module.zip",
   "bugs": "https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-automations/issues",
   "readme": "https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-automations/blob/main/README.md",
   "changelog": "https://github.com/nscarpinatodev/scorpious187s-pf2e-sf2e-automations/blob/main/CHANGELOG.md",

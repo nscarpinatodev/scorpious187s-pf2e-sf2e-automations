@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1
+
+- **Now requires Scorpious187's Module Library**, which tells GMs when an update is out. Foundry offers to
+  install it with this module.
+
+No changes to how effects are applied.
+
 ## 0.1.0
 
 Initial release, for Foundry v14 with the Pathfinder 2e (8.x) and Starfinder 2e (1.x) systems.
